@@ -1,0 +1,54 @@
+/* HuluxTV design tokens: warm stone page, flat burnt orange main, charcoal accent, 6-10px corners */
+:root {
+  --bg: #f5f4f1;
+  --bg-2: #ebe9e3;
+  --bg-3: #dfdcd3;
+  --panel: #ffffff;
+  --panel-2: #faf9f6;
+  --surface: rgba(255, 255, 255, 0.8);
+  --surface-2: rgba(255, 255, 255, 0.9);
+  --border: rgba(38, 39, 43, 0.13);
+  --border-strong: rgba(38, 39, 43, 0.26);
+
+  --text: #26272b;
+  --text-2: #45464c;
+  --muted: #62636a;
+
+  --c1: #b8500f;        /* burnt orange */
+  --c1-deep: #98400a;
+  --c2: #2b2d33;        /* charcoal */
+  --c3: #98400a;
+  --c3-soft: #7f3508;
+  --ink: #26272b;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #b42318;
+  --warn: #9a6700;
+
+  --grad: #b8500f;
+  --grad-warm: #2b2d33;
+  --grad-text: linear-gradient(#98400a, #98400a);
+  --shadow: 0 8px 22px -16px rgba(38, 39, 43, 0.35);
+  --glow: none;
+  --lift: 0 10px 22px -14px rgba(38, 39, 43, 0.4);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 5px;
+  --r: 8px;
+  --r-lg: 10px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: light;
+}

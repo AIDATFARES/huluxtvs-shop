@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64">
+  <g>
+  <rect width="64" height="64" rx="10" fill="#2b2d33"/>
+  <path d="M17 16h8v32h-8zM39 16h8v32h-8zM25 28h14v8H25z" fill="#ffffff"/>
+  <path d="M41 12l11 7-11 7z" fill="#e0742b"/></g>
+  <text x="76" y="43" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#26272b">Hulux<tspan fill="#b8500f">TV</tspan></text>
+</svg>
